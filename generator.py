@@ -1,6 +1,6 @@
 import string
 import secrets
-
+from colorama import Fore
 
 def gerar_senha(tamanho, caracteres):
     senha = ""
@@ -66,7 +66,7 @@ def main():
         caracteres += string.punctuation
 
     if caracteres == "":
-        print("Erro: Você precisa escolher pelo menos um tipo de caractere!")
+        print(Fore.RED + "Erro: Você precisa escolher pelo menos um tipo de caractere!")
         return
 
     senha = gerar_senha(tamanho, caracteres)
