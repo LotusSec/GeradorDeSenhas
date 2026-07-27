@@ -1,6 +1,8 @@
 import string
 import secrets
-from colorama import Fore
+from colorama import init, Fore
+
+init(autoreset=True)
 
 def gerar_senha(tamanho, caracteres):
     senha = ""
@@ -84,14 +86,12 @@ def main():
     else:
         barra = "██████████"
 
-    print(Fore.YELLOW + "\n==============================")
-    print(Fore.YELLOW + "🔐 SENHA GERADA")
-    print(Fore.YELLOW + "==============================")
-    
-    print(senha)
-    print()
-    print(f"📊 Força: {barra} {forca}")
-
+print(Fore.YELLOW + "\n==============================" + Style.RESET_ALL)
+print(Fore.YELLOW + "🔐 SENHA GERADA" + Style.RESET_ALL)
+print(Fore.YELLOW + "==============================" + Style.RESET_ALL)
+print(senha)
+print()
+print(f"📊 Força: {barra} {forca}")
 
 if __name__ == "__main__":
     main()
