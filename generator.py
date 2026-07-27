@@ -87,6 +87,7 @@ def main():
     print(Fore.YELLOW + "\n==============================")
     print(Fore.YELLOW + "🔐 SENHA GERADA")
     print(Fore.YELLOW + "==============================")
+    
     print(senha)
     print()
     print(f"📊 Força: {barra} {forca}")
