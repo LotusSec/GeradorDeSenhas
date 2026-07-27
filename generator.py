@@ -84,9 +84,9 @@ def main():
     else:
         barra = "██████████"
 
-    print("\n==============================")
-    print("🔐 SENHA GERADA")
-    print("==============================")
+    print(Fore.YELLOW + "\n==============================")
+    print(Fore.YELLOW + "🔐 SENHA GERADA")
+    print(Fore.YELLOW + "==============================")
     print(senha)
     print()
     print(f"📊 Força: {barra} {forca}")
