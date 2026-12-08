@@ -43,7 +43,7 @@ B@9r!Lm2#Qa7Pz$K
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/wvwh/GeradorDeSenhas.git
+git clone https://github.com/KodioSec/GeradorDeSenhas.git
 ```
 
 ### 2. Entre na pasta
@@ -103,6 +103,6 @@ Este projeto está licenciado sob a licença **MIT**.
 
 ## 👤 Autor
 
-GitHub: **https://github.com/wvwh**
+GitHub: **https://github.com/KodioSec**
 
 ⭐ Se este projeto foi útil para você, considere deixar uma estrela no repositório.
